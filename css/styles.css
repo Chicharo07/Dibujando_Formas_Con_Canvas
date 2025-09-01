@@ -1,0 +1,39 @@
+/* Gradiente para navbar y hero */
+.bg-gradient-primary {
+  background: linear-gradient(90deg, #6d5ef7, #2dd4bf);
+}
+
+.bg-hero {
+  background:
+    radial-gradient(900px 500px at 15% 10%, rgba(124,92,255,.18), transparent 60%),
+    radial-gradient(700px 500px at 85% 0%, rgba(45,212,191,.18), transparent 55%);
+}
+
+.title-gradient {
+  background: linear-gradient(90deg, #6d5ef7, #2dd4bf, #82aaff, #ff8a00);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: saturate(1.1);
+}
+
+/* Tarjetas tipo “glass” */
+.card-glass {
+  background: color-mix(in oklab, var(--bs-body-bg), transparent 80%);
+  border: 1px solid color-mix(in oklab, var(--bs-body-color), transparent 88%) !important;
+  backdrop-filter: blur(10px);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-glass:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 .5rem 2rem rgba(0,0,0,.15);
+}
+
+/* Canvas con textura suave */
+.canvas-bg {
+  border: 1px dashed color-mix(in oklab, var(--bs-body-color), transparent 80%);
+  background:
+    radial-gradient(180px 120px at 20% 20%, rgba(124,92,255,.12), transparent 70%),
+    radial-gradient(180px 120px at 80% 20%, rgba(45,212,191,.12), transparent 70%),
+    linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,0));
+}
